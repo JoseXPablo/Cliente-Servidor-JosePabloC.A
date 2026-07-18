@@ -1,0 +1,10 @@
+ESTADO DE CUENTA
+
+ID: 1 - Compra en supermercado - $45000
+ID: 2 - Pago en restaurante - $18500
+ID: 3 - Compra en linea - $32000
+
+Monto de contado: $95500
+Monto con interes (2.6%): $97983
+Cash back (0.1%): $95.5
+Monto final a pagar: $97887.5
